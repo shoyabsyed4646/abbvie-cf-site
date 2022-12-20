@@ -1,0 +1,35 @@
+﻿body.hc-mode header nav.navbar .navbar-collapse ul li a.nav-link {
+    color: #3c2109;
+}
+
+    body.hc-mode header nav.navbar .navbar-collapse ul li a.nav-link:hover {
+        color: #000000b3;
+    }
+
+
+body.hc-mode .banner-sec .info h1,
+body.hc-mode .banner-sec .info .desc p,
+body.hc-mode .isi-area .isi-content p {
+    color: #2a2a2a;
+}
+
+body.hc-mode .banner-sec .info .desc a.btn-primary {
+    background-color: #fff;
+    color: #af0808;
+}
+
+body.hc-mode .twocol-form-sec .container .col-12 .row .block .block2 .btn-primary {
+    background: #af0808;
+    color: #fff;
+}
+
+body.hc-mode .isi-area .isi-content h2,
+body.hc-mode .isi-area .isi-content h3 {
+    color: #af0808;
+}
+
+
+body.hc-mode .isi-area .isi-content p a {
+    color: #af0808;
+    border-bottom: solid 1px #af0808;
+}
