@@ -65,7 +65,7 @@ $(document).ready(function () {
     });
 
     //Start: Inner page scroll script
-    $('.navbar .navbar-nav li a').click(function () {
+    $('.navbar .navbar-nav li a').on('click', function () {
         if ($('.navbar .navbar-nav li a').attr('href').slice('#')[1] == '#') {
             var anchor_target = $(this).attr('href').split('#');
             if (document.querySelectorAll('.fixed-top').length == 0) {
@@ -92,7 +92,7 @@ $(document).ready(function () {
     });
 
     if($(window).width() < 767) {
-$('.isi-area__expand').click(function(e) {
+        $('.isi-area__expand').on('click', function (e) {
 e.preventDefault();
 var attr = $(this).attr('href').split('#')[1];
 $("body, html").animate({

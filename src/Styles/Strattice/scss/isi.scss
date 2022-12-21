@@ -1,0 +1,395 @@
+.isi-area {
+    margin-bottom: 10px;
+
+    & .container-fluid {
+        padding: 5px 15px;
+    }
+
+    a {
+        // display: inline-block;
+        width: auto;
+        text-decoration: underline;
+    }
+
+    & .isi-content {
+        & h2, & h3 ,& h3.head3{
+            font-family: 'Arial';
+            font-weight: 700;
+            font-size: 0.875rem;
+            color: #e25929;
+            margin-bottom: 20px;
+
+            & sup {
+                &.content_sup {
+                    font-size: 55%;
+                    top: -.6em;
+                    font-weight: normal;
+                }
+            }
+        }
+
+        & h3 {
+            font-size: 0.75rem;
+            margin-bottom: 3px !important;
+            line-height: 0.75rem;
+        }
+        & h3.head3{
+            margin-bottom:20px !important;
+        }
+        & p {
+            font-family: 'Arial';
+            font-size: 0.745rem;
+            color: #5b5e5f;
+            margin-bottom: 20px;
+            line-height: 0.875rem;
+
+            & sup {
+                &.content_sup {
+                    font-size: 55%;
+                    top: -.6em;
+                    font-weight: normal;
+                }
+            }
+
+            & a {
+                text-decoration: none;
+                color: #e25929;
+                border-bottom: solid 1px #e25929;
+            }
+        }
+
+        & p:nth-last-child(-n + 3) {
+            font-weight: 700;
+        }
+
+        & p:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    & .isi-area__backtop {
+        color: #0669b6;
+        display: inline-block;
+        font-size: .875rem;
+        font-weight: bold;
+        font-family: Open Sans;
+        text-decoration: none;
+        float: none;
+        margin-left: 40px;
+        margin-top: 25px;
+    }
+
+    & .isi-area__backtop {
+        & img {
+            margin-bottom: 5px;
+            width: 12px;
+            height: 12px;
+        }
+    }
+
+    &.on-page {
+        .isi-content {
+            height: auto;
+            overflow: hidden;
+            font-size: 1rem;
+            line-height: 30px;
+            font-family: arial;
+            padding: 30px 40px;
+
+            & .isi-header {
+                background: $primary-color;
+                margin: 0 -40px 20px;
+                margin-bottom: 20px;
+                color: #ffffff;
+                font-size: 0.75rem;
+                line-height: 0.75rem;
+                padding: 10px 10px 10px 40px;
+                font-family: Open Sans;
+                font-weight: 700;
+
+                & sup {
+                    &.content_sup {
+                        font-weight: 400;
+                        font-size: 55%;
+                        top: -.6em;
+                    }
+                }
+
+                & a {
+                    float: right;
+                    color: $white-color;
+                    font-family: Open Sans;
+                    display: flex;
+                    align-items: center;
+                    font-size: 0.875rem;
+                    font-weight: 700;
+                    text-decoration: none;
+                    padding-right: 40px;
+                }
+            }
+        }
+
+        padding: 1.875rem 0 0;
+    }
+
+    &.fixed {
+        position: fixed;
+        background: $white-color;
+        bottom: 0;
+        width: 100%;
+        left: 0;
+        right: 0;
+        z-index: 1;
+        height: auto;
+        color: $white-color;
+        margin-bottom: 0px;
+        padding: 0px;
+        font-weight: 700;
+
+        &.placeholder {
+            visibility: hidden !important;
+        }
+
+        .container-fluid {
+            padding: 0 15px;
+
+            & .row {
+                flex-direction: row-reverse;
+                height: 180px;
+                -webkit-transition: height ease-out .35s;
+                -moz-transition: height ease-out .35s;
+                -ms-transition: height ease-out .35s;
+                -o-transition: height ease-out .35s;
+                transition: height ease-out .35s;
+                z-index: 1030;
+                position: fixed;
+                width: 100%;
+                max-width: 980px;
+                margin: 0 auto;
+                z-index: 1;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: #FFF;
+
+                & a, & .isi-header {
+                    color: $white-color;
+                    font-family: Open Sans;
+                    padding: 0;
+                    display: flex;
+                    align-items: center;
+                }
+
+                & a {
+                    font-size: 0.875rem;
+                    font-weight: 700;
+                    text-decoration: none;
+                    padding-right: 40px !important;
+                }
+
+                & .isi-header {
+                    width: 80%;
+                    padding: 10px;
+                    background: $primary-color;
+                    justify-content: flex-start;
+                    padding-left: 40px;
+
+                    & sup {
+                        &.content_sup {
+                            font-weight: 400;
+                            font-size: 55%;
+                            top: -0.3em;
+                        }
+                    }
+                }
+            }
+
+            & .isi-area__expand {
+                padding: 10px;
+                background: $primary-color;
+            }
+
+            & .isi-content, & .isi-header {
+                flex-grow: 1;
+                font-size: 0.75rem;
+                line-height: 0.75rem;
+            }
+
+            & .isi-content {
+                background: #FFF;
+                padding: 30px 40px;
+                height: -webkit-calc(100% - 30px);
+                height: -moz-calc(100% - 30px);
+                height: -o-calc(100% - 30px);
+                height: calc(100% - 30px);
+            }
+        }
+
+        &.enlarged {
+            & .row {
+                height: -webkit-calc(100% - 81px);
+                height: -moz-calc(100% - 81px);
+                height: -o-calc(100% - 81px);
+                height: calc(100% - 81px);
+
+                & .isi-content {
+                    overflow-y: auto;
+                }
+            }
+        }
+    }
+
+    & .page-isi {
+        /*@extend .container;*/
+    }
+}
+
+@media only screen and (max-width:$mobileMaxwidth) {
+    .isi-area {
+        &.on-page {
+            padding-top: 0;
+            background: $btnbg-Color;
+
+
+            & .isi-content {
+                text-align: left;
+                padding: 15px 15px 0;
+
+                & h2, & h3, & p {
+                    font-size: 0.563rem;
+                    margin-bottom: 12px;
+                    line-height: .563rem;
+
+                    & sup {
+                        &.content_sup {
+                            font-size: .28rem;
+                            top: 3px;
+                            font-weight: 400;
+                            vertical-align: text-top;
+                        }
+                    }
+                }
+
+                & p {
+                    line-height: 11px;
+                }
+
+                & .isi-header {
+                    padding: 5px 75px 5px 40px;
+                    font-size: 0.563rem;
+                    display: inline-block;
+                    position: relative;
+
+                    & span {
+                        width: 75%;
+                        display: inline-block;
+                    }
+
+                    & a {
+                        font-size: 0.563rem !important;
+                        position: absolute;
+                        right: 5px;
+                        top: 16% ;
+                    }
+                }
+            }
+
+            & .isi-area__backtop {
+                margin-left: 15px;
+                font-size: .563rem !important;
+            }
+
+            & .isi-area__backtop {
+                & img {
+                    width: 8px;
+                    height: 8px;
+                    margin-bottom: 2px;
+                }
+            }
+        }
+
+        &.fixed {
+            .container-fluid {
+                & .row {
+                    & a {
+                        padding-right: 15px !important;
+                        font-size: 9px;
+                        margin-left: -2px;
+                        position: relative;
+                    }
+
+                    & .isi-header {
+                        padding: 5px 0 5px 15px;
+                        font-size: 9px;
+                        width: 75%;
+                        display: inline-block;
+                    }
+
+                    & .isi-content {
+                        padding: 15px;
+
+                        & h2, & h3, & p {
+                            font-size: 0.563rem;
+                            margin-bottom: 15px;
+                        }
+
+                        & p {
+                            line-height: 11px;
+                        }
+
+                        & h2 {
+                            margin-bottom: 17px;
+                            line-height: 11px;
+                        }
+                    }
+                }
+
+                & .isi-area__expand {
+                    & span {
+                        &:first-child {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media only screen and (max-width:$tabMaxwidth) {
+    .isi-area {
+        &.on-page {
+            & .isi-content {
+                & .isi-header {
+                    & a {
+                        font-size: 0.875rem;
+                    }
+                }
+            }
+        }
+
+        &.fixed {
+            .container-fluid {
+                & .row {
+                    & a {
+                        margin-left: -2px;
+                        position: relative;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (min-width:$tabMinwidth) {
+    .isi-area {
+        &.fixed {
+            .container-fluid {
+                & .row {
+                    height: 175px !important;
+                }
+            }
+        }
+    }
+}

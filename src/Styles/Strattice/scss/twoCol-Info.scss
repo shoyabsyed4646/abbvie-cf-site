@@ -1,0 +1,60 @@
+.twoCol-Info {
+    & .container {
+        & .col-12 {
+            & .row {
+                padding: 45px 115px;
+
+                & .block1 {
+                    width: 39%;
+                }
+
+                & .block2 {
+                    width: 56%;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    justify-content: center;
+                    margin-left: 35px;
+
+                    & h3 {
+                        font-family: 'gesta';
+                        font-size: 0.875rem;
+                        color: $primary-color;
+                        margin-bottom: 15px;
+                    }
+
+                    & h2 {
+                        font-family: 'gesta';
+                        font-weight: 700;
+                        font-size: 1.875rem;
+                        line-height: 1.875rem;
+                        color: $text-color;
+                        margin-bottom: 15px;
+                    }
+
+                    & p {
+                        font-family: Open Sans;
+                        font-size: 0.875rem;
+                        color: $text-color;
+                        line-height: 1.125rem;
+                        margin-bottom: 0;
+                        width: 83.8%;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:$mobileMaxwidth) {
+    .twoCol-Info {
+        & .container {
+            & .col-12 {
+                & .row {
+                    & .block1 {
+                    }
+                }
+            }
+        }
+    }
+}

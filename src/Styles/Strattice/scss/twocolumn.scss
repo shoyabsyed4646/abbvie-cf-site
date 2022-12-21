@@ -1,0 +1,97 @@
+.twocolumn {
+    margin-bottom: 30px;
+
+    & .container {
+        & .col-12 {
+            & .row {
+                & p {
+                    font-family: Open Sans;
+                    font-size: 0.875rem;
+                    color: $text-color;
+                }
+            }
+        }
+    }
+
+    &.show_your_phone {
+        & .container {
+            & .col-12 {
+                & .row {
+                    align-items: center;
+                    max-width: 730px;
+                    margin: 0 auto;
+                    display: flex;
+                    background: #e6f0f8;
+                    padding: 10px 65px;
+                    margin-top: 10px;
+
+                    & .block1 {
+                        width: 12%;
+                    }
+
+                    & .block2 {
+                        width: 82%;
+                        margin-left: 25px;
+
+                        & p {
+                            margin: 0;
+                            line-height: 1rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (min-width:$tabMinwidth) and (max-width:$tabMaxwidth) {
+    .twocolumn {
+        &.show_your_phone {
+            & .container {
+                & .col-12 {
+                    & .row {
+                        max-width: 99%;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:$mobileMaxwidth) {
+    .twocolumn {
+        &.show_your_phone {
+            padding-left: 20px;
+            padding-right: 20px;
+
+            & .container {
+                & .col-12 {
+                    & .row {
+                        padding: 20px;
+
+                        & .block1 {
+                            width: 35%;
+
+                            & img {
+                                width: 85px;
+                            }
+                        }
+
+                        & .block2 {
+                            margin-left: 15px;
+                            width: 58%;
+
+                            & p {
+                                font-weight: 600;
+                                font-size: 11px;
+                                line-height: 13px;
+                                width: 100%;
+                                margin: 0;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
