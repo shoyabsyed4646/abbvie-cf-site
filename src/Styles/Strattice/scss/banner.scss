@@ -1,0 +1,103 @@
+.banner-sec {
+    margin-bottom: 0px;
+
+    & .info {
+        & .container {
+            padding: 75px 95px;
+        }
+
+        left: 0;
+
+        & h1 {
+            font-size: 1.625rem;
+            color: #5b5e5f;
+            margin-bottom: 10px;
+            font-family: 'gesta';
+
+            & span {
+                font-weight: 700;
+                font-size: 2.875rem;
+            }
+        }
+
+        & .desc {
+            width: 430px;
+
+            & p {
+                font-size: 1rem;
+                line-height: 1.25rem;
+                color: $white-color;
+                font-family: Open Sans;
+                margin-bottom: 40px;
+            }
+
+            & a {
+                &.btn-primary {
+                    padding: 9px 18px;
+                    /*color: #F64747;
+                    background-color: #fff;
+                    color: #AF0808;*/
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (min-width:$tabMinwidth) and (max-width:$tabMaxwidth) {
+    .banner-sec {
+        & .info {
+            & .container {
+                padding: 35px 45px;
+                width: 100%;
+            }
+
+            & h1 {
+                font-size: 1.75rem;
+            }
+
+            & .desc {
+                font-size: 1rem;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:$mobileMaxwidth) {
+    .banner-sec {
+        & .row {
+            align-items: flex-start;
+        }
+
+        & .info {
+            & .container {
+                padding: 20px 35px;
+                width: 100%;
+            }
+
+            & h1 {
+                & span {
+                    font-size: 1.40625rem;
+                }
+
+                font-size: 0.875rem;
+                margin-bottom: 5px;
+            }
+
+            & .desc {
+                width: 229px;
+
+                & a {
+                    margin-top: 0px;
+                    font-size: 0.585625rem;
+                }
+
+                & p {
+                    font-size: 0.625rem;
+                    line-height: 12px;
+                    font-family: Open Sans;
+                    margin-bottom: 10px;
+                }
+            }
+        }
+    }
+}

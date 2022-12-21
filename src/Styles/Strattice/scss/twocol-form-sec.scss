@@ -1,0 +1,171 @@
+.twocol-form-sec {
+    margin: 0 auto;
+    /*display: flex;
+    align-items: center;
+    justify-content: center;
+        */
+    & .container {
+        & .col-12 {
+            & .row {
+                & .block {
+                    max-width: 730px;
+                    margin: 0px auto;
+                    padding: 65px 100px;
+                    margin-top: -50px;
+                    background: #fff;
+                    border: solid 1px #828485;
+
+                    & .block1 {
+                        font-family: 'gesta';
+                        font-weight: 700;
+                        font-size: 1.5rem;
+                        line-height: 1.625rem;
+                        color: $text-color;
+                        border-bottom: solid 1px #828485;
+                        padding-bottom: 8px;
+                    }
+
+                    & .block2 {
+                        & legend {
+                            font-family: Open Sans;
+                            font-weight: 700;
+                            font-size: 0.875rem;
+                            line-height: 13px;
+                            color: $primary-color;
+                            padding: 20px 0 25px;
+                        }
+
+                        & .form-group {
+                            & .form-check-label {
+                                font-family: Open Sans;
+                                font-weight: 700;
+                                font-size: 1rem;
+                                color: $text-color;
+                            }
+
+                            .check-custom {
+                                display: block;
+                                position: relative;
+                                padding-left: 25px;
+                                cursor: pointer;
+                                -webkit-user-select: none;
+                                -moz-user-select: none;
+                                -ms-user-select: none;
+                                user-select: none;
+                                margin-bottom: 0;
+
+
+
+                                & input[type=checkbox] {
+                                    position: relative;
+                                    top: 0px;
+                                    @extend .d-none;
+
+                                    &:checked {
+                                        & ~ .checkmark {
+                                            &:after {
+                                                display: block;
+                                            }
+                                        }
+                                    }
+                                }
+
+
+
+                                & .checkmark {
+                                    display: inline-block;
+                                    position: absolute;
+                                    top: 3px;
+                                    left: 0;
+                                    width: 15px;
+                                    height: 15px;
+                                    border: 1px solid #b8b8b8;
+                                    background: $white-color;
+
+
+
+                                    &:after {
+                                        content: "";
+                                        position: absolute;
+                                        display: none;
+                                        left: 0px;
+                                        top: 0px;
+                                        background-color: #e25929;
+                                        width: 13px;
+                                        height: 13px;
+                                    }
+                                }
+                            }
+
+                            &.form-check {
+                                padding-left: 0;
+                            }
+                        }
+
+                        & .btn-primary {
+                            padding: 10px 41px;
+                            background: #e25929;
+                            color: #fff;
+                            border-radius: 3px;
+                            font-size: 12px;
+                            margin-top: 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:$mobileMaxwidth) {
+    .twocol-form-sec {
+        & .container {
+            & .col-12 {
+                & .row {
+                    & .block {
+                        width: auto;
+                        margin: 0 20px;
+                        padding: 35px 20px;
+                        margin-top: -35px;
+
+                        & .block1 {
+                            font-size: 1.188rem;
+                            line-height: 0.813rem;
+                            color: $text-color;
+                            padding-bottom: 8px;
+                        }
+
+                        & .block2 {
+                            margin: 0;
+
+                            & p {
+                                font-size: 0.688rem;
+                                line-height: 13px;
+                                margin: 10px 0 20px;
+                            }
+
+                            & .form-group {
+                                margin-bottom: 15px;
+
+                                & .form-check-label {
+                                    font-size: 11.5px;
+                                    line-height: 16.5px;
+                                }
+
+                                & .check-custom {
+                                    & .checkmark {
+                                        top: 2px;
+                                    }
+                                }
+                            }
+
+                            & .btn-primary {
+                                margin-top: 15px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
