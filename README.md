@@ -13,4 +13,4 @@ Each branch is tied to an environment
 
 ## Other
 - Netlify Tips - https://btsconfluence.abbvie.com/display/AAAEM/Netlify+101
-- Contact form goes to SFMC.
+- Form hits the netlify function to create a PDF based off selections on the form.
